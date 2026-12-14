@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WHOSE BAG｜新官網專案展示</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f4eb;
+      --ink: #192c23;
+      --muted: #4e5e53;
+      --line: #c9cec1;
+      --green: #20382d;
+      --lime: #e0ec9d;
+      font: 100%/1.65 system-ui, "Microsoft JhengHei", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .wrap { width: min(70rem, 100% - 2.5rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px solid var(--line); }
+    .site-header .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 2rem; padding-block: 1rem; }
+    .brand { font-weight: 900; letter-spacing: .13em; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; }
+    nav a, .eyebrow, .kind { font-size: .88rem; font-weight: 700; }
+    .hero { display: grid; grid-template-columns: 1.2fr 1fr; background: var(--green); color: var(--paper); margin-block: 2rem 0; }
+    .hero-copy { padding: clamp(1.5rem, 5vw, 4.5rem); }
+    .eyebrow { color: var(--lime); margin: 0 0 1.25rem; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font: 700 clamp(2.5rem, 7vw, 5rem)/.98 Georgia, serif; letter-spacing: -.055em; }
+    .tagline { margin-block: 1.5rem .45rem; font-size: 1.25rem; font-weight: 700; }
+    .hero-copy > p:last-child { color: #e0e9db; }
+    .hero-art {
+      display: grid;
+      place-items: center;
+      min-height: 17rem;
+      padding: 3.5rem 1rem 1rem;
+      overflow: hidden;
+      background: radial-gradient(circle at center, #f1f6c9, var(--lime) 68%);
+    }
+    .bag {
+      position: relative;
+      width: min(70%, 15rem);
+      aspect-ratio: 1.24;
+      border-radius: 12% 12% 22% 22%;
+      background: #385442;
+      box-shadow: inset -12px -12px #2f4738, 18px 19px #20382d22;
+      transform: rotate(-12deg);
+    }
+    .bag::before {
+      content: "";
+      position: absolute;
+      inset: -36% 27% 80%;
+      border: .65rem solid #385442;
+      border-bottom: 0;
+      border-radius: 52% 52% 0 0;
+    }
+    .bag::after {
+      content: "";
+      position: absolute;
+      inset: 43% 19% 16%;
+      border: 1px dashed #b0bf9f;
+      border-radius: 8% 8% 20% 20%;
+      background: #ffffff08;
+    }
+    section + section { margin-top: clamp(2.75rem, 6vw, 5rem); }
+    .section-heading { margin-bottom: 1.15rem; }
+    h2 { font-size: clamp(1.65rem, 4vw, 2.6rem); line-height: 1.2; }
+    .section-heading p { color: var(--muted); margin-top: .4rem; }
+    .samples, .journey { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .samples { gap: .85rem; }
+    .samples li { background: #fffdf6; border-top: .3rem solid #58725b; padding: 1.25rem; }
+    .samples li:nth-child(2) { border-color: #a8704f; }
+    .samples li:nth-child(3) { border-color: #867343; }
+    .kind { color: var(--muted); margin-bottom: .65rem; }
+    h3 { font-size: 1.12rem; line-height: 1.45; }
+    li h3 + p { margin-top: .5rem; color: var(--muted); }
+    .journey { gap: 1.25rem; }
+    .journey li { padding-top: 1rem; border-top: 1px solid var(--line); }
+    footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-block: 1rem; font-size: .88rem; color: var(--muted); }
+    @media (max-width: 44rem) {
+      .hero, .samples, .journey { grid-template-columns: 1fr; }
+      .hero-art { min-height: 13rem; }
+      .bag { width: 8rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">WHOSE BAG</a>
+      <nav aria-label="報告導覽">
+        <a href="#brand">品牌定位</a>
+        <a href="#bags">代表包款</a>
+        <a href="#website">網站規劃</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" id="brand" aria-labelledby="brand-title">
+      <div class="hero-copy">
+        <p class="eyebrow">新官網專案展示</p>
+        <h1 id="brand-title" lang="en">Everyday Bags,<br>Made for Your Life.</h1>
+        <p class="tagline">日常所需，剛剛好的包。</p>
+        <p>從短程出門到通勤上班，依照每天要帶的物品，找到合適的包款。</p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="bag"></div></div>
+    </section>
+
+    <section id="bags" aria-labelledby="bags-title">
+      <div class="section-heading">
+        <h2 id="bags-title">代表包款</h2>
+        <p>選自官網專案的展示目錄。</p>
+      </div>
+      <ul class="samples" role="list">
+        <li>
+          <p class="kind">側背包 · WB008</p>
+          <h3>LANA 輕量斜背小方包</h3>
+          <p>聚酯纖維，輕量、多隔層、2WAY。</p>
+        </li>
+        <li>
+          <p class="kind">手提包 · WB012</p>
+          <h3>SADIE 尼龍兩用托特</h3>
+          <p>防潑水尼龍，可收納 A4 文件和 15 吋筆電。</p>
+        </li>
+        <li>
+          <p class="kind">後背包 · WBKK030</p>
+          <h3>多口袋大容量後背包</h3>
+          <p>防潑水聚酯纖維，可收納 A4 文件和 15 吋筆電。</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="website" aria-labelledby="website-title">
+      <div class="section-heading"><h2 id="website-title">新官網的瀏覽流程</h2></div>
+      <ol class="journey">
+        <li><h3>找到合適的包款</h3><p>從商品分類開始瀏覽，也可用關鍵字搜尋與條件篩選縮小範圍。</p></li>
+        <li><h3>確認商品細節</h3><p>查看材質、尺寸、重量與款式，判斷是否符合使用需求。</p></li>
+        <li><h3>了解購買方式</h3><p>透過購物須知確認付款、配送與退換貨規則，再進入購物車及結帳流程。</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer><div class="wrap">WHOSE BAG · 專案報告展示頁，僅供瀏覽。</div></footer>
+</body>
+</html>
